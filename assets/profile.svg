@@ -1,0 +1,421 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 936" width="1200" height="936" role="img" aria-labelledby="allTitle allDesc">
+  <title id="allTitle">WENKE / wksama — 极客终端档案</title>
+  <desc id="allDesc">上半部分为赛博终端主视觉：WENKE 故障艺术字、轨道卫星、扫描雷达与霓虹地平线；下半部分为身份终端档案：头像扫描框、whoami 信息与属性条。</desc>
+  <defs>
+    <clipPath id="outerClip"><rect width="1200" height="936" rx="16"/></clipPath>
+  </defs>
+  <rect width="1200" height="936" fill="#04070e"/>
+  <g clip-path="url(#outerClip)">
+<style><![CDATA[
+
+    .h-mono { font-family: 'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace; }
+    .h-cjk { font-family: 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif; }
+    .h-h-tw { animation: h-tw 4s ease-in-out infinite; }
+    @keyframes h-tw { 0%,100% { opacity: .15; } 50% { opacity: .85; } }
+    .h-scanbar { animation: h-scan 7s linear infinite; }
+    @keyframes h-scan { 0% { transform: translateY(-120px); } 100% { transform: translateY(500px); } }
+    .h-h-gl1 { animation: h-gl1 6.5s steps(1) infinite; }
+    @keyframes h-gl1 {
+      0%, 84%, 100% { transform: translate(0,0); opacity: .85; }
+      85% { transform: translate(-5px, 2px); }
+      87% { transform: translate(4px, -2px); }
+      89% { transform: translate(-3px, 1px); }
+      91% { transform: translate(0,0); }
+    }
+    .h-h-gl2 { animation: h-gl2 6.5s steps(1) infinite; }
+    @keyframes h-gl2 {
+      0%, 85%, 100% { transform: translate(0,0); opacity: .8; }
+      86% { transform: translate(5px, -2px); }
+      88% { transform: translate(-4px, 2px); }
+      90% { transform: translate(3px, -1px); }
+      92% { transform: translate(0,0); }
+    }
+    .h-h-gl3 { animation: h-gl3 6.5s steps(1) infinite; }
+    @keyframes h-gl3 {
+      0%, 86%, 100% { transform: translate(0,0); }
+      87% { transform: translate(2px, 0); }
+      88% { transform: translate(-2px, 0); }
+      89% { transform: translate(0,0); }
+    }
+    .h-h-spin-orbit { animation: h-spin 22s linear infinite; animation-delay: -13.4s; transform-origin: 1040px 520px; transform-box: view-box; }
+    .h-h-spin-radar { animation: h-spin 5s linear infinite; transform-origin: 948px 142px; transform-box: view-box; }
+    .h-h-spin-ring { animation: h-spin 28s linear infinite reverse; transform-origin: 948px 142px; transform-box: view-box; }
+    @keyframes h-spin { to { transform: rotate(360deg); } }
+    .h-h-blink { animation: h-blink 1.15s steps(1) infinite; }
+    @keyframes h-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .h-h-blink-soft { animation: h-blinkSoft 2.6s ease-in-out infinite; }
+    @keyframes h-blinkSoft { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+    .h-pulse-ring { animation: h-pulseRing 3.2s ease-in-out infinite; }
+    @keyframes h-pulseRing { 0%, 100% { opacity: .18; } 50% { opacity: .5; } }
+    .float { animation: h-floaty 6s ease-in-out infinite; }
+    @keyframes h-floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .h-h-tw, .h-scanbar, .h-h-gl1, .h-h-gl2, .h-h-gl3, .h-h-spin-orbit, .h-h-spin-radar, .h-h-spin-ring, .h-h-blink, .h-h-blink-soft, .h-pulse-ring, .float { animation: none !important; }
+    }
+  
+]]></style>
+<defs>
+    <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04070e"/>
+      <stop offset="0.55" stop-color="#060c18"/>
+      <stop offset="1" stop-color="#04060c"/>
+    </linearGradient>
+    <radialGradient id="h-auroraA" cx="18%" cy="8%" r="70%">
+      <stop offset="0" stop-color="#0d4a5e" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#0d4a5e" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0d4a5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h-auroraB" cx="88%" cy="18%" r="55%">
+      <stop offset="0" stop-color="#5a1a67" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#5a1a67" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h-planet" cx="36%" cy="22%" r="82%">
+      <stop offset="0" stop-color="#1a6b80"/>
+      <stop offset="0.35" stop-color="#0d3a50"/>
+      <stop offset="0.72" stop-color="#05182a"/>
+      <stop offset="1" stop-color="#020711"/>
+    </radialGradient>
+    <radialGradient id="h-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0.55" stop-color="#22e6ff" stop-opacity="0.32"/>
+      <stop offset="0.78" stop-color="#22e6ff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#22e6ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h-rim" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#22e6ff"/>
+      <stop offset="0.55" stop-color="#7a7bff"/>
+      <stop offset="1" stop-color="#ff3bd4"/>
+    </linearGradient>
+    <linearGradient id="h-titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e8fbff"/>
+      <stop offset="1" stop-color="#8fdcf2"/>
+    </linearGradient>
+    <linearGradient id="h-gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22e6ff" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#22e6ff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#22e6ff" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="h-scanBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22e6ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22e6ff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#22e6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="h-leftShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#04070e" stop-opacity="0.78"/>
+      <stop offset="0.55" stop-color="#04070e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#04070e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="h-vignette" cx="50%" cy="46%" r="72%">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.6"/>
+    </radialGradient>
+    <pattern id="h-scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" y="0" fill="#000000" opacity="0.28"/>
+    </pattern>
+    <filter id="h-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="h-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="h-planetClip"><circle cx="1040" cy="520" r="300"/></clipPath>
+    <mask id="h-gridMask">
+      <rect width="1200" height="480" fill="url(#h-gridMaskGrad)"/>
+    </mask>
+    <linearGradient id="h-gridMaskGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.45" stop-color="#555"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+
+  
+
+  <rect width="1200" height="480" fill="url(#h-bg)"/>
+  <rect width="1200" height="480" fill="url(#h-auroraA)"/>
+  <rect width="1200" height="480" fill="url(#h-auroraB)"/>
+
+  <g id="h-stars">
+    <circle cx="276.4" cy="454.5" r="0.8" fill="#d9f4ff" class="h-tw" style="animation-duration:3.19s;animation-delay:-0.26s" opacity="0.37"/><circle cx="1191.0" cy="105.2" r="1.8" fill="#ff9fe6" class="h-tw" style="animation-duration:2.52s;animation-delay:-2.92s" opacity="0.5"/><circle cx="235.6" cy="393.4" r="0.7" fill="#8fe9ff" class="h-tw" style="animation-duration:4.39s;animation-delay:-4.55s" opacity="0.51"/><circle cx="569.6" cy="430.8" r="1.8" fill="#d9f4ff" class="h-tw" style="animation-duration:2.87s;animation-delay:-1.55s" opacity="0.44"/><circle cx="990.2" cy="58.0" r="0.7" fill="#ff9fe6" class="h-tw" style="animation-duration:3.79s;animation-delay:-4.15s" opacity="0.7"/><circle cx="619.9" cy="104.5" r="0.8" fill="#d9f4ff" class="h-tw" style="animation-duration:4.89s;animation-delay:-3.24s" opacity="0.49"/><circle cx="237.5" cy="447.0" r="1.4" fill="#ff9fe6" class="h-tw" style="animation-duration:4.27s;animation-delay:-3.51s" opacity="0.39"/><circle cx="430.3" cy="415.4" r="0.8" fill="#8fe9ff" class="h-tw" style="animation-duration:3.05s;animation-delay:-3.61s" opacity="0.6"/><circle cx="1132.8" cy="399.4" r="1.4" fill="#8fe9ff" class="h-tw" style="animation-duration:4.96s;animation-delay:-1.85s" opacity="0.51"/><circle cx="611.6" cy="41.1" r="1.4" fill="#8fe9ff" class="h-tw" style="animation-duration:6.14s;animation-delay:-3.27s" opacity="0.37"/><circle cx="22.1" cy="167.3" r="0.9" fill="#8fe9ff" class="h-tw" style="animation-duration:2.54s;animation-delay:-1.53s" opacity="0.67"/><circle cx="1063.5" cy="89.3" r="1.1" fill="#d9f4ff" class="h-tw" style="animation-duration:2.88s;animation-delay:-5.6s" opacity="0.35"/><circle cx="915.5" cy="147.2" r="0.7" fill="#d9f4ff" class="h-tw" style="animation-duration:5.67s;animation-delay:-2.28s" opacity="0.53"/><circle cx="1079.7" cy="72.5" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:4.23s;animation-delay:-2.51s" opacity="0.39"/><circle cx="120.6" cy="47.6" r="0.7" fill="#d9f4ff" class="h-tw" style="animation-duration:5.53s;animation-delay:-3.16s" opacity="0.65"/><circle cx="605.8" cy="336.6" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:2.66s;animation-delay:-0.1s" opacity="0.42"/><circle cx="787.3" cy="64.0" r="0.9" fill="#d9f4ff" class="h-tw" style="animation-duration:3.84s;animation-delay:-5.79s" opacity="0.57"/><circle cx="598.8" cy="36.1" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:2.54s;animation-delay:-5.79s" opacity="0.34"/><circle cx="1156.3" cy="212.9" r="0.7" fill="#ff9fe6" class="h-tw" style="animation-duration:3.22s;animation-delay:-1.34s" opacity="0.65"/><circle cx="459.2" cy="58.3" r="1.8" fill="#ff9fe6" class="h-tw" style="animation-duration:4.26s;animation-delay:-0.76s" opacity="0.51"/><circle cx="115.1" cy="438.8" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:4.01s;animation-delay:-2.16s" opacity="0.28"/><circle cx="65.9" cy="59.7" r="0.8" fill="#d9f4ff" class="h-tw" style="animation-duration:5.37s;animation-delay:-4.25s" opacity="0.58"/><circle cx="989.8" cy="252.9" r="1.8" fill="#d9f4ff" class="h-tw" style="animation-duration:5.5s;animation-delay:-3.02s" opacity="0.5"/><circle cx="391.7" cy="186.2" r="1.4" fill="#8fe9ff" class="h-tw" style="animation-duration:5.05s;animation-delay:-0.04s" opacity="0.7"/><circle cx="888.1" cy="438.4" r="1.1" fill="#ff9fe6" class="h-tw" style="animation-duration:3.32s;animation-delay:-1.78s" opacity="0.74"/><circle cx="445.2" cy="444.8" r="0.9" fill="#8fe9ff" class="h-tw" style="animation-duration:4.52s;animation-delay:-3.75s" opacity="0.64"/><circle cx="358.3" cy="400.4" r="0.8" fill="#8fe9ff" class="h-tw" style="animation-duration:4.39s;animation-delay:-2.27s" opacity="0.35"/><circle cx="478.1" cy="185.9" r="1.8" fill="#8fe9ff" class="h-tw" style="animation-duration:4.55s;animation-delay:-4.14s" opacity="0.66"/><circle cx="724.2" cy="176.1" r="1.1" fill="#d9f4ff" class="h-tw" style="animation-duration:3.2s;animation-delay:-4.94s" opacity="0.38"/><circle cx="89.3" cy="348.2" r="0.9" fill="#8fe9ff" class="h-tw" style="animation-duration:6.45s;animation-delay:-4.68s" opacity="0.74"/><circle cx="332.5" cy="390.9" r="0.9" fill="#ff9fe6" class="h-tw" style="animation-duration:3.54s;animation-delay:-5.33s" opacity="0.37"/><circle cx="299.0" cy="123.1" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:5.46s;animation-delay:-1.5s" opacity="0.43"/><circle cx="932.4" cy="376.2" r="1.1" fill="#ff9fe6" class="h-tw" style="animation-duration:2.75s;animation-delay:-1.02s" opacity="0.71"/><circle cx="938.9" cy="71.5" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:3.18s;animation-delay:-1.59s" opacity="0.48"/><circle cx="1036.6" cy="428.1" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:2.78s;animation-delay:-3.64s" opacity="0.41"/><circle cx="53.8" cy="434.8" r="0.8" fill="#d9f4ff" class="h-tw" style="animation-duration:5.08s;animation-delay:-2.2s" opacity="0.66"/><circle cx="866.1" cy="286.3" r="0.9" fill="#8fe9ff" class="h-tw" style="animation-duration:3.31s;animation-delay:-4.46s" opacity="0.28"/><circle cx="1073.7" cy="433.3" r="1.4" fill="#8fe9ff" class="h-tw" style="animation-duration:3.83s;animation-delay:-0.96s" opacity="0.7"/><circle cx="184.1" cy="345.7" r="0.7" fill="#8fe9ff" class="h-tw" style="animation-duration:2.81s;animation-delay:-1.34s" opacity="0.71"/><circle cx="407.0" cy="100.3" r="0.7" fill="#d9f4ff" class="h-tw" style="animation-duration:2.63s;animation-delay:-4.72s" opacity="0.66"/><circle cx="670.4" cy="159.6" r="0.8" fill="#d9f4ff" class="h-tw" style="animation-duration:5.42s;animation-delay:-2.87s" opacity="0.75"/><circle cx="1110.6" cy="69.6" r="0.9" fill="#d9f4ff" class="h-tw" style="animation-duration:3.29s;animation-delay:-1.04s" opacity="0.63"/><circle cx="80.0" cy="419.8" r="1.4" fill="#ff9fe6" class="h-tw" style="animation-duration:5.14s;animation-delay:-1.72s" opacity="0.54"/><circle cx="1069.5" cy="436.1" r="1.8" fill="#8fe9ff" class="h-tw" style="animation-duration:4.71s;animation-delay:-4.26s" opacity="0.62"/><circle cx="931.1" cy="95.0" r="0.9" fill="#d9f4ff" class="h-tw" style="animation-duration:5.19s;animation-delay:-2.86s" opacity="0.67"/><circle cx="335.8" cy="302.8" r="1.4" fill="#8fe9ff" class="h-tw" style="animation-duration:4.59s;animation-delay:-5.62s" opacity="0.65"/><circle cx="681.1" cy="189.3" r="0.8" fill="#d9f4ff" class="h-tw" style="animation-duration:5.78s;animation-delay:-3.88s" opacity="0.4"/><circle cx="46.0" cy="411.2" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:6.27s;animation-delay:-2.08s" opacity="0.56"/><circle cx="177.6" cy="327.4" r="0.7" fill="#d9f4ff" class="h-tw" style="animation-duration:5.79s;animation-delay:-2.69s" opacity="0.63"/><circle cx="1004.5" cy="269.7" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:6.36s;animation-delay:-0.65s" opacity="0.74"/><circle cx="855.4" cy="179.1" r="0.9" fill="#d9f4ff" class="h-tw" style="animation-duration:2.84s;animation-delay:-1.92s" opacity="0.49"/><circle cx="209.0" cy="117.4" r="0.9" fill="#ff9fe6" class="h-tw" style="animation-duration:4.76s;animation-delay:-5.6s" opacity="0.44"/><circle cx="752.4" cy="25.9" r="0.8" fill="#8fe9ff" class="h-tw" style="animation-duration:6.21s;animation-delay:-3.98s" opacity="0.28"/><circle cx="1143.8" cy="244.6" r="1.1" fill="#8fe9ff" class="h-tw" style="animation-duration:3.9s;animation-delay:-3.37s" opacity="0.32"/><circle cx="323.5" cy="18.5" r="1.1" fill="#8fe9ff" class="h-tw" style="animation-duration:5.44s;animation-delay:-3.5s" opacity="0.48"/><circle cx="359.0" cy="195.0" r="1.1" fill="#ff9fe6" class="h-tw" style="animation-duration:4.23s;animation-delay:-3.78s" opacity="0.7"/><circle cx="527.5" cy="71.0" r="1.8" fill="#ff9fe6" class="h-tw" style="animation-duration:2.84s;animation-delay:-4.31s" opacity="0.43"/><circle cx="686.4" cy="102.3" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:5.31s;animation-delay:-1.04s" opacity="0.5"/><circle cx="48.8" cy="262.4" r="1.8" fill="#ff9fe6" class="h-tw" style="animation-duration:5.51s;animation-delay:-1.31s" opacity="0.38"/><circle cx="1051.9" cy="99.5" r="0.7" fill="#d9f4ff" class="h-tw" style="animation-duration:2.46s;animation-delay:-2.66s" opacity="0.41"/><circle cx="41.0" cy="10.5" r="0.7" fill="#8fe9ff" class="h-tw" style="animation-duration:5.42s;animation-delay:-3.46s" opacity="0.26"/><circle cx="970.1" cy="160.7" r="0.7" fill="#d9f4ff" class="h-tw" style="animation-duration:4.1s;animation-delay:-5.47s" opacity="0.68"/><circle cx="814.9" cy="247.6" r="0.8" fill="#ff9fe6" class="h-tw" style="animation-duration:4.37s;animation-delay:-5.92s" opacity="0.7"/><circle cx="511.3" cy="76.6" r="0.8" fill="#8fe9ff" class="h-tw" style="animation-duration:5.1s;animation-delay:-4.67s" opacity="0.72"/><circle cx="524.5" cy="31.1" r="1.1" fill="#d9f4ff" class="h-tw" style="animation-duration:5.25s;animation-delay:-1.19s" opacity="0.39"/><circle cx="919.3" cy="154.2" r="0.8" fill="#8fe9ff" class="h-tw" style="animation-duration:3.32s;animation-delay:-2.38s" opacity="0.38"/><circle cx="626.4" cy="287.7" r="1.1" fill="#d9f4ff" class="h-tw" style="animation-duration:5.66s;animation-delay:-4.22s" opacity="0.34"/><circle cx="963.9" cy="312.0" r="1.1" fill="#d9f4ff" class="h-tw" style="animation-duration:3.04s;animation-delay:-4.95s" opacity="0.58"/><circle cx="105.5" cy="168.5" r="1.4" fill="#ff9fe6" class="h-tw" style="animation-duration:5.78s;animation-delay:-3.3s" opacity="0.7"/><circle cx="1037.2" cy="458.4" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:2.96s;animation-delay:-0.99s" opacity="0.36"/><circle cx="951.2" cy="291.2" r="0.8" fill="#ff9fe6" class="h-tw" style="animation-duration:4.68s;animation-delay:-5.65s" opacity="0.61"/><circle cx="715.3" cy="101.2" r="1.8" fill="#d9f4ff" class="h-tw" style="animation-duration:2.93s;animation-delay:-4.65s" opacity="0.47"/><circle cx="1183.3" cy="73.4" r="0.8" fill="#d9f4ff" class="h-tw" style="animation-duration:5.35s;animation-delay:-2.39s" opacity="0.71"/><circle cx="480.6" cy="364.8" r="0.7" fill="#ff9fe6" class="h-tw" style="animation-duration:2.88s;animation-delay:-4.07s" opacity="0.46"/><circle cx="20.5" cy="164.8" r="1.8" fill="#d9f4ff" class="h-tw" style="animation-duration:6.02s;animation-delay:-5.85s" opacity="0.26"/><circle cx="26.0" cy="334.9" r="1.8" fill="#ff9fe6" class="h-tw" style="animation-duration:4.45s;animation-delay:-2.24s" opacity="0.69"/><circle cx="130.3" cy="89.3" r="0.7" fill="#d9f4ff" class="h-tw" style="animation-duration:6.5s;animation-delay:-1.66s" opacity="0.35"/><circle cx="755.5" cy="42.6" r="0.9" fill="#ff9fe6" class="h-tw" style="animation-duration:3.81s;animation-delay:-4.25s" opacity="0.55"/><circle cx="1150.0" cy="349.7" r="0.9" fill="#d9f4ff" class="h-tw" style="animation-duration:4.98s;animation-delay:-5.82s" opacity="0.49"/><circle cx="562.0" cy="361.8" r="1.4" fill="#d9f4ff" class="h-tw" style="animation-duration:6.42s;animation-delay:-4.7s" opacity="0.51"/><circle cx="609.8" cy="194.1" r="1.1" fill="#d9f4ff" class="h-tw" style="animation-duration:4.54s;animation-delay:-5.26s" opacity="0.74"/><circle cx="687.3" cy="293.1" r="1.8" fill="#8fe9ff" class="h-tw" style="animation-duration:3.1s;animation-delay:-1.98s" opacity="0.53"/><circle cx="1135.3" cy="297.6" r="1.1" fill="#8fe9ff" class="h-tw" style="animation-duration:4.67s;animation-delay:-1.79s" opacity="0.43"/><circle cx="74.1" cy="193.7" r="0.9" fill="#ff9fe6" class="h-tw" style="animation-duration:2.69s;animation-delay:-1.48s" opacity="0.47"/><circle cx="838.2" cy="96.1" r="1.4" fill="#8fe9ff" class="h-tw" style="animation-duration:2.67s;animation-delay:-0.38s" opacity="0.28"/>
+  </g>
+
+  <g mask="url(#h-gridMask)" opacity="0.55">
+    <g stroke="url(#h-gridFade)" stroke-width="1" fill="none" filter="url(#h-soft)">
+      <line x1="220.0" y1="338" x2="-1200" y2="480"/><line x1="253.8" y1="338" x2="-1040" y2="480"/><line x1="287.6" y1="338" x2="-880" y2="480"/><line x1="321.3" y1="338" x2="-720" y2="480"/><line x1="355.1" y1="338" x2="-560" y2="480"/><line x1="388.9" y1="338" x2="-400" y2="480"/><line x1="422.7" y1="338" x2="-240" y2="480"/><line x1="456.4" y1="338" x2="-80" y2="480"/><line x1="490.2" y1="338" x2="80" y2="480"/><line x1="524.0" y1="338" x2="240" y2="480"/><line x1="557.8" y1="338" x2="400" y2="480"/><line x1="591.6" y1="338" x2="560" y2="480"/><line x1="625.3" y1="338" x2="720" y2="480"/><line x1="659.1" y1="338" x2="880" y2="480"/><line x1="692.9" y1="338" x2="1040" y2="480"/><line x1="726.7" y1="338" x2="1200" y2="480"/><line x1="760.4" y1="338" x2="1360" y2="480"/><line x1="794.2" y1="338" x2="1520" y2="480"/><line x1="828.0" y1="338" x2="1680" y2="480"/><line x1="861.8" y1="338" x2="1840" y2="480"/><line x1="895.6" y1="338" x2="2000" y2="480"/><line x1="929.3" y1="338" x2="2160" y2="480"/><line x1="963.1" y1="338" x2="2320" y2="480"/><line x1="996.9" y1="338" x2="2480" y2="480"/>
+      <line x1="-50" y1="342" x2="1250" y2="342"/><line x1="-50" y1="347" x2="1250" y2="347"/><line x1="-50" y1="353" x2="1250" y2="353"/><line x1="-50" y1="360" x2="1250" y2="360"/><line x1="-50" y1="369" x2="1250" y2="369"/><line x1="-50" y1="380" x2="1250" y2="380"/><line x1="-50" y1="394" x2="1250" y2="394"/><line x1="-50" y1="412" x2="1250" y2="412"/><line x1="-50" y1="435" x2="1250" y2="435"/><line x1="-50" y1="464" x2="1250" y2="464"/><line x1="-50" y1="500" x2="1250" y2="500"/>
+    </g>
+  </g>
+  <line x1="380" y1="338" x2="1200" y2="338" stroke="#22e6ff" stroke-width="1" opacity="0.35" filter="url(#h-soft)"/>
+
+  <!-- planet + orbit -->
+  <circle cx="1040" cy="520" r="332" fill="url(#h-halo)"/>
+  <g clip-path="url(#h-planetClip)">
+    <circle cx="1040" cy="520" r="300" fill="url(#h-planet)"/>
+    <g fill="none" stroke="#22e6ff" stroke-width="1" opacity="0.13">
+      <ellipse cx="1040" cy="520" rx="300" ry="60"/>
+      <ellipse cx="1040" cy="520" rx="300" ry="130"/>
+      <ellipse cx="1040" cy="520" rx="300" ry="200"/>
+      <ellipse cx="1040" cy="520" rx="300" ry="265"/>
+      <ellipse cx="1040" cy="520" rx="60" ry="300"/>
+      <ellipse cx="1040" cy="520" rx="140" ry="300"/>
+      <ellipse cx="1040" cy="520" rx="220" ry="300"/>
+    </g>
+    <rect x="730" y="210" width="620" height="320" fill="url(#h-scanlines)" opacity="0.7"/>
+  </g>
+  <circle cx="1040" cy="520" r="300" fill="none" stroke="url(#h-rim)" stroke-width="2.4" filter="url(#h-soft)"/>
+  <circle cx="1040" cy="520" r="300" fill="none" stroke="url(#h-rim)" stroke-width="1" opacity="0.9" class="h-pulse-ring"/>
+  <circle cx="1040" cy="520" r="330" fill="none" stroke="#22e6ff" stroke-width="1" stroke-dasharray="3 9" opacity="0.32"/>
+
+  <g class="h-spin-orbit">
+    <g transform="translate(1370 520)">
+      <g transform="rotate(-28)">
+        <rect x="-30" y="-8" width="18" height="16" rx="1.5" fill="#0c3346" stroke="#22e6ff" stroke-width="1.2"/>
+        <rect x="12" y="-8" width="18" height="16" rx="1.5" fill="#0c3346" stroke="#22e6ff" stroke-width="1.2"/>
+        <line x1="-24" y1="-8" x2="-24" y2="8" stroke="#22e6ff" stroke-width="0.8" opacity="0.6"/>
+        <line x1="-18" y1="-8" x2="-18" y2="8" stroke="#22e6ff" stroke-width="0.8" opacity="0.6"/>
+        <line x1="18" y1="-8" x2="18" y2="8" stroke="#22e6ff" stroke-width="0.8" opacity="0.6"/>
+        <line x1="24" y1="-8" x2="24" y2="8" stroke="#22e6ff" stroke-width="0.8" opacity="0.6"/>
+        <rect x="-11" y="-6" width="22" height="12" rx="3" fill="#eaf7ff"/>
+        <circle cx="0" cy="0" r="14" fill="#22e6ff" opacity="0.25" filter="url(#h-soft)"/>
+        <line x1="0" y1="-6" x2="0" y2="-16" stroke="#eaf7ff" stroke-width="1.4"/>
+        <circle cx="0" cy="-17" r="1.8" fill="#ff3bd4" class="h-blink"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- radar -->
+  <g id="h-radar">
+    <circle cx="948" cy="142" r="54" fill="#060d17" fill-opacity="0.55" stroke="#22e6ff" stroke-width="1" opacity="0.45"/>
+    <circle cx="948" cy="142" r="36" fill="none" stroke="#22e6ff" stroke-width="0.8" opacity="0.25"/>
+    <circle cx="948" cy="142" r="18" fill="none" stroke="#22e6ff" stroke-width="0.8" opacity="0.25"/>
+    <line x1="894" y1="142" x2="1002" y2="142" stroke="#22e6ff" stroke-width="0.7" opacity="0.22"/>
+    <line x1="948" y1="88" x2="948" y2="196" stroke="#22e6ff" stroke-width="0.7" opacity="0.22"/>
+    <g class="h-spin-radar">
+      <path d="M 948 142 L 948 88 A 54 54 0 0 0 922 95 Z" fill="#b8ff3c" opacity="0.16"/>
+      <line x1="948" y1="142" x2="948" y2="88" stroke="#b8ff3c" stroke-width="1.6" opacity="0.85"/>
+    </g>
+    <g class="h-spin-ring">
+      <circle cx="948" cy="142" r="61" fill="none" stroke="#22e6ff" stroke-width="1" stroke-dasharray="2 10" opacity="0.5"/>
+    </g>
+    <circle cx="970" cy="120" r="2.2" fill="#b8ff3c" class="h-blink-soft"/>
+    <circle cx="930" cy="158" r="1.8" fill="#ff3bd4" class="h-blink-soft" style="animation-delay:1.2s"/>
+    <circle cx="948" cy="142" r="2" fill="#22e6ff"/>
+    <text x="948" y="216" text-anchor="middle" class="h-mono" font-size="10" letter-spacing="2.5" fill="#5f8aa0">SCANNING · 未知海域</text>
+  </g>
+
+  <!-- HUD top -->
+  <g class="h-mono">
+    <circle cx="48" cy="44" r="3.5" fill="#b8ff3c" class="h-blink"/>
+    <text x="62" y="48" font-size="12" letter-spacing="2.4" fill="#8fb3c6">UPLINK // <tspan fill="#b8ff3c">ONLINE</tspan></text>
+    <text x="1152" y="48" text-anchor="end" font-size="12" letter-spacing="2.4" fill="#8fb3c6">SECTOR 08 · SOL-3 · <tspan fill="#22e6ff">LIVE FEED</tspan></text>
+  </g>
+
+  <!-- readability shade (behind content) -->
+  <rect x="0" y="0" width="820" height="480" fill="url(#h-leftShade)" pointer-events="none"/>
+
+  <!-- title -->
+  <g class="h-mono" font-weight="900" font-size="150" letter-spacing="8">
+    <g transform="translate(-5 0)"><text x="70" y="282" fill="#22e6ff" opacity="0.8" class="h-gl1">WENKE</text></g>
+    <g transform="translate(5 0)"><text x="70" y="282" fill="#ff3bd4" opacity="0.75" class="h-gl2">WENKE</text></g>
+    <text x="70" y="282" fill="url(#h-titleGrad)" filter="url(#h-glow)" class="h-gl3">WENKE</text>
+  </g>
+
+  <g class="h-mono">
+    <text x="74" y="326" font-size="24" letter-spacing="5" fill="#22e6ff">[ wksama ]</text>
+    <line x1="306" y1="318" x2="392" y2="318" stroke="#22e6ff" stroke-width="1" opacity="0.5"/>
+    <text x="406" y="323" font-size="11.5" letter-spacing="2.4" fill="#6f95ab">EST. 2018 · EARTH</text>
+  </g>
+
+  <text x="74" y="382" class="h-cjk" font-size="34" font-weight="700" fill="#f2fbff" letter-spacing="1.5">把脑洞，<tspan fill="#22e6ff">编译</tspan>成现实。</text>
+
+  <g class="h-mono" font-size="17.5">
+    <text x="74" y="422" fill="#22e6ff">$ whoami</text>
+    <text x="170" y="422" fill="#cfe3ef" class="h-cjk">→ 卫星调度员 · 代码炼金术士 · 海贼预备役</text>
+    <rect x="574" y="408" width="10" height="17" fill="#22e6ff" class="h-blink"/>
+  </g>
+
+  <g class="h-mono" font-size="11" letter-spacing="2.2">
+    <text x="74" y="452" fill="#4f748a">[ <tspan fill="#b8ff3c">SIGNAL 98%</tspan> ]</text>
+    <text x="228" y="452" fill="#4f748a">[ <tspan fill="#22e6ff">CURIOSITY ∞</tspan> ]</text>
+    <text x="380" y="452" fill="#4f748a">[ <tspan fill="#ff3bd4">ONE PIECE : SEARCHING…</tspan> ]</text>
+  </g>
+
+  <!-- frame -->
+  <g fill="none" stroke="#22e6ff" stroke-width="2" opacity="0.55">
+    <path d="M 26 46 L 26 26 L 46 26"/>
+    <path d="M 1154 26 L 1174 26 L 1174 46"/>
+    <path d="M 1174 434 L 1174 454 L 1154 454"/>
+    <path d="M 46 454 L 26 454 L 26 434"/>
+  </g>
+  
+
+  <rect x="0" y="0" width="1200" height="480" fill="url(#h-scanlines)" opacity="0.55" pointer-events="none"/>
+  <g class="h-scanbar" pointer-events="none"><rect x="0" y="0" width="1200" height="110" fill="url(#h-scanBar)"/></g>
+  <rect x="0" y="0" width="1200" height="480" fill="url(#h-vignette)" pointer-events="none"/>
+
+
+<g transform="translate(0 496)">
+<style><![CDATA[
+
+    .i-mono { font-family: 'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace; }
+    .i-cjk { font-family: 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif; }
+    .i-ring { animation: i-spin 26s linear infinite; transform-origin: 188px 232px; transform-box: view-box; }
+    .i-ring2 { animation: i-spin 40s linear infinite reverse; transform-origin: 188px 232px; transform-box: view-box; }
+    @keyframes i-spin { to { transform: rotate(360deg); } }
+    .i-i-blink { animation: i-blink 1.2s steps(1) infinite; }
+    @keyframes i-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .i-i-breathe { animation: i-breathe 2.8s ease-in-out infinite; }
+    @keyframes i-breathe { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    .i-bar { animation: i-grow 1.4s cubic-bezier(.2,.8,.2,1); transform-box: fill-box; transform-origin: 0 50%; }
+    @keyframes i-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .i-scanbar { animation: i-scan 6.5s linear infinite; }
+    @keyframes i-scan { 0% { transform: translateY(-90px); } 100% { transform: translateY(440px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .i-ring, .i-ring2, .i-i-blink, .i-i-breathe, .i-bar, .i-scanbar { animation: none !important; }
+    }
+  
+]]></style>
+<defs>
+    <linearGradient id="i-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b15"/>
+      <stop offset="0.6" stop-color="#050912"/>
+      <stop offset="1" stop-color="#070a14"/>
+    </linearGradient>
+    <radialGradient id="i-glowA" cx="14%" cy="40%" r="55%">
+      <stop offset="0" stop-color="#0d4a5e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0d4a5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="i-glowB" cx="92%" cy="0%" r="50%">
+      <stop offset="0" stop-color="#5a1a67" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#5a1a67" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="i-barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22e6ff"/><stop offset="1" stop-color="#7a7bff"/>
+    </linearGradient>
+    <linearGradient id="i-barLime" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8ff3c"/><stop offset="1" stop-color="#22e6ff"/>
+    </linearGradient>
+    <linearGradient id="i-barPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3bd4"/><stop offset="1" stop-color="#ff7a90"/>
+    </linearGradient>
+    <radialGradient id="i-vignette" cx="46%" cy="40%" r="80%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.5"/>
+    </radialGradient>
+    <pattern id="i-scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000" opacity="0.3"/>
+    </pattern>
+    <pattern id="i-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#22e6ff" opacity="0.12"/>
+    </pattern>
+    <filter id="i-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="i-avatarClip"><circle cx="188" cy="232" r="108"/></clipPath>
+    <clipPath id="i-cardClip"><rect x="0" y="0" width="1200" height="440" rx="14"/></clipPath>
+  </defs>
+
+  
+
+  <g clip-path="url(#i-cardClip)">
+    <rect width="1200" height="440" fill="url(#i-bg)"/>
+    <rect width="1200" height="440" fill="url(#i-dots)"/>
+    <rect width="1200" height="440" fill="url(#i-glowA)"/>
+    <rect width="1200" height="440" fill="url(#i-glowB)"/>
+
+    <!-- header -->
+    <g class="i-mono" font-size="12.5" letter-spacing="3">
+      <text x="44" y="40" fill="#22e6ff">DOSSIER // 001</text>
+      <text x="1156" y="40" text-anchor="end" fill="#ff3bd4">CLEARANCE ▸ PIRATE</text>
+    </g>
+    <line x1="44" y1="56" x2="1156" y2="56" stroke="#173b4f" stroke-width="1"/>
+    <line x1="44" y1="56" x2="210" y2="56" stroke="#22e6ff" stroke-width="1.5" opacity="0.7"/>
+
+    <!-- portrait scanner -->
+    <g>
+      <circle cx="188" cy="232" r="108" fill="#07111c"/>
+      <g clip-path="url(#i-avatarClip)">
+        <image href="data:image/jpeg;base64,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" x="68" y="112" width="240" height="240" preserveAspectRatio="xMidYMid slice"/>
+        <rect x="68" y="112" width="240" height="240" fill="#22e6ff" opacity="0.08"/>
+        <rect x="68" y="112" width="240" height="240" fill="url(#i-scanlines)" opacity="0.65"/>
+      </g>
+      <circle cx="188" cy="232" r="108" fill="none" stroke="#22e6ff" stroke-width="2" filter="url(#i-soft)"/>
+      <circle cx="188" cy="232" r="108" fill="none" stroke="url(#i-ringGrad)" stroke-width="2"/>
+      <linearGradient id="i-ringGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#22e6ff"/><stop offset="1" stop-color="#ff3bd4"/>
+      </linearGradient>
+      <circle cx="188" cy="232" r="122" fill="none" stroke="#22e6ff" stroke-width="1" stroke-dasharray="2 8" opacity="0.5" class="i-ring"/>
+      <g class="i-ring2">
+        <circle cx="188" cy="232" r="134" fill="none" stroke="#22e6ff" stroke-width="1.2" stroke-dasharray="26 18" opacity="0.38"/>
+      </g>
+      <!-- corner brackets -->
+      <g fill="none" stroke="#22e6ff" stroke-width="2" opacity="0.75">
+        <path d="M 62 128 L 62 108 L 82 108"/>
+        <path d="M 294 108 L 314 108 L 314 128"/>
+        <path d="M 314 336 L 314 356 L 294 356"/>
+        <path d="M 82 356 L 62 356 L 62 336"/>
+      </g>
+      <text x="188" y="404" text-anchor="middle" class="i-mono" font-size="12" letter-spacing="2.5" fill="#22e6ff">UNIT // WK-SAMA</text>
+      <text x="188" y="424" text-anchor="middle" class="i-mono" font-size="10.5" letter-spacing="2" fill="#6f95ab">STATUS: <tspan fill="#b8ff3c">OPERATIONAL</tspan></text>
+    </g>
+
+    <!-- terminal window -->
+    <g>
+      <rect x="356" y="74" width="800" height="336" rx="10" fill="#040a12" stroke="#1b3a4f" stroke-width="1.2"/>
+      <path d="M 356 84 a 10 10 0 0 1 10 -10 h 780 a 10 10 0 0 1 10 10 v 26 h -800 z" fill="#0a1522"/>
+      <line x1="356" y1="110" x2="1156" y2="110" stroke="#17374a" stroke-width="1"/>
+      <circle cx="380" cy="92" r="4.5" fill="#ff5f56"/>
+      <circle cx="397" cy="92" r="4.5" fill="#ffbd2e"/>
+      <circle cx="414" cy="92" r="4.5" fill="#27c93f"/>
+      <text x="756" y="96" text-anchor="middle" class="i-mono" font-size="11.5" letter-spacing="1.5" fill="#6f95ab">wksama@earth: ~/identity</text>
+
+      <text x="382" y="152" class="i-mono" font-size="14.5" fill="#22e6ff">$ ./whoami<tspan fill="#6f95ab"> --verbose</tspan></text>
+      <line x1="382" y1="164" x2="1130" y2="164" stroke="#17374a" stroke-width="0.8" opacity="0.7"/>
+
+      <text x="382" y="190" class="i-mono" font-size="12" letter-spacing="2" fill="#6f95ab">NAME</text><text x="494" y="190" class="i-cjk" font-size="16.5" fill="#eaf7ff">Wenke / wksama</text>
+    <text x="382" y="216" class="i-mono" font-size="12" letter-spacing="2" fill="#6f95ab">ORIGIN</text><text x="494" y="216" class="i-cjk" font-size="16.5" fill="#eaf7ff">Earth · since 2018</text>
+    <text x="382" y="242" class="i-mono" font-size="12" letter-spacing="2" fill="#6f95ab">ROLE</text><text x="494" y="242" class="i-cjk" font-size="16.5" fill="#eaf7ff">卫星调度员 · 代码炼金术士 · 海贼预备役</text>
+    <text x="382" y="268" class="i-mono" font-size="12" letter-spacing="2" fill="#6f95ab">MOTTO</text><text x="494" y="268" class="i-cjk" font-size="16.5" fill="#eaf7ff">把「如果」变成「已经」</text>
+      <circle cx="500" cy="287" r="3.6" fill="#b8ff3c" class="i-breathe"/>
+      <text x="382" y="292" class="i-mono" font-size="12" letter-spacing="2" fill="#6f95ab">STATUS</text>
+      <text x="512" y="292" class="i-cjk" font-size="16.5" fill="#b8ff3c">ONLINE — 好奇心溢出中</text>
+
+      <line x1="382" y1="306" x2="1130" y2="306" stroke="#17374a" stroke-width="0.8" opacity="0.7"/>
+      <text x="382" y="334" class="i-mono" font-size="10.5" letter-spacing="1.8" fill="#6f95ab">CURIOSITY</text>
+    <rect x="496" y="326" width="318" height="8" rx="4" fill="#0c1b28" stroke="#17374a" stroke-width="0.8"/>
+    <rect x="496" y="326" width="318.0" height="8" rx="4" fill="url(#i-barCyan)" class="i-bar"/>
+    <text x="830" y="334" class="i-mono" font-size="11" fill="#22e6ff">100%</text>
+    <text x="382" y="357" class="i-mono" font-size="10.5" letter-spacing="1.8" fill="#6f95ab">SHIPPING</text>
+    <rect x="496" y="349" width="318" height="8" rx="4" fill="#0c1b28" stroke="#17374a" stroke-width="0.8"/>
+    <rect x="496" y="349" width="292.6" height="8" rx="4" fill="url(#i-barLime)" class="i-bar"/>
+    <text x="830" y="357" class="i-mono" font-size="11" fill="#b8ff3c">92%</text>
+    <text x="382" y="380" class="i-mono" font-size="10.5" letter-spacing="1.8" fill="#6f95ab">SLEEP</text>
+    <rect x="496" y="372" width="318" height="8" rx="4" fill="#0c1b28" stroke="#17374a" stroke-width="0.8"/>
+    <rect x="496" y="372" width="38.2" height="8" rx="4" fill="url(#i-barPink)" class="i-bar"/>
+    <text x="830" y="380" class="i-mono" font-size="11" fill="#ff3bd4">12%</text>
+
+      <text x="382" y="398" class="i-mono" font-size="14" fill="#22e6ff">$</text>
+      <rect x="398" y="384" width="9" height="16" fill="#22e6ff" class="i-blink"/>
+    </g>
+
+    <!-- frame -->
+    <g fill="none" stroke="#22e6ff" stroke-width="2" opacity="0.5">
+      <path d="M 18 40 L 18 18 L 40 18"/>
+      <path d="M 1160 18 L 1182 18 L 1182 40"/>
+      <path d="M 1182 400 L 1182 422 L 1160 422"/>
+      <path d="M 40 422 L 18 422 L 18 400"/>
+    </g>
+
+    <rect width="1200" height="440" fill="url(#i-scanlines)" opacity="0.5"/>
+    <g class="i-scanbar"><rect x="0" y="0" width="1200" height="90" fill="#22e6ff" opacity="0.035"/></g>
+    <rect width="1200" height="440" fill="url(#i-vignette)"/>
+  </g>
+  
+
+</g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="935" rx="16" fill="none" stroke="#173b4f" stroke-width="1"/>
+</svg>
