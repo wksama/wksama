@@ -1,50 +1,98 @@
-### Hi there 👋
+<div align="center">
+  <img src="assets/hero.svg" width="100%" alt="WENKE / wksama — 把脑洞，编译成现实。">
+</div>
 
-blog: https://apksilo.com
+<br>
 
-## I'm Wenke.
+<img src="assets/idcard.svg" width="100%" alt="Wenke 的系统档案：卫星调度员 · 代码炼金术士 · 海贼预备役">
 
-### 💻 &nbsp;About Me 
+## 🛰 信号发射记录 <sub>`// SELECTED TRANSMISSIONS`</sub>
 
-- 🤔 &nbsp; Exploring new technologies and developing software solutions to our worlds tech problems.
+### `[001]` 🛰 MINE_EARTH — 让卫星为你拍壁纸
 
+> 把向日葵 8 号卫星眼里的地球，变成你桌面上的一块光。
+> 离地三万六千公里，每十分钟，替你重新看一眼这颗星球。
 
-### 🛠 &nbsp;Tech Stack
+[`github.com/wksama/MineEarth`](https://github.com/wksama/MineEarth) · `★ 149`
 
-- 🌐 &nbsp;
-  ![GO](https://img.shields.io/badge/GO-282C34?style=flat&logo=GO)
-  ![PHP](https://img.shields.io/badge/PHP-282C34?style=flat&logo=PHP)
-  ![CSS](https://img.shields.io/badge/CSS3-282C34?style=flat&logo=CSS3)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-282C34?style=flat&logo=javascript)
-  ![Bootstrap](https://img.shields.io/badge/Bootstrap-282C34?style=flat&logo=bootstrap)
-  ![Node.js](https://img.shields.io/badge/Node.js-282C34?style=flat&logo=node.js)
-  ![VUE](https://img.shields.io/badge/VUE-282C34?style=flat&logo=VUE.JS)
+### `[002]` 📺 TVMAX — 把影院带回家
 
-- 🛢 &nbsp;
-  ![MYSQL](https://img.shields.io/badge/MySQL-282C34?style=flat&logo=mysql)
-  ![MYSQL](https://img.shields.io/badge/SQLite-282C34?style=flat&logo=sqlite)
-  ![REDIS](https://img.shields.io/badge/Redis-282C34?style=flat&logo=redis)
-- ⚙️ &nbsp;
-  ![Git](https://img.shields.io/badge/-Git-282C34?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-282C34?style=flat&logo=github)
-  ![GitLab](https://img.shields.io/badge/-GitLab-282C34?style=flat&logo=gitlab)
-  ![Markdown](https://img.shields.io/badge/-Markdown-282C34?style=flat&logo=markdown)
-- 🔧 &nbsp;
-  ![IDEA](https://img.shields.io/badge/IDEA-282C34?style=flat&logo=IntelliJ%20IDEA&logoColor=007ACC)
+> 点播、直播、网盘、弹幕，统统塞进一个顺手的播放器。
+> 能力像乐高一样由插件拼出来，想看什么，由你决定。
 
-## My Stats
-<p>
-<a href="https://github.com/wenkechen">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=wenkechen&show_icons=true" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wenkechen&layout=compact&show_icons=true" />
-</a>
-</p>
+[`github.com/wksama/TVMax`](https://github.com/wksama/TVMax) · [`tvmax.onesapk.com`](https://tvmax.onesapk.com)
 
-##  🤝🏻 &nbsp;Connect with Me
+### `[003]` 📰 NEWS — 把新闻现场钉在时间线上
 
-<p align="center">
-<a href="https://wenkechen.github.io"><img src="https://img.shields.io/badge/-wenkechen.github.io-3423A6?style=flat-square&logo=Google-Chrome&logoColor=white"/></a>
-<a href="mailto:wencochen@gamil.com"><img src="https://img.shields.io/badge/-wencochen@gamil.com-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
+> 自动捕获喷嚏图挂，生成一份不会消失在信息洪流里的静态新闻档案。
+> 机器负责记住，你只负责看见。
 
-<!--
-**cdthomp1/cdthomp1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[`github.com/wksama/news`](https://github.com/wksama/news) · [`news`](https://wenkechen.github.io/news/)
+
+### `[004]` 📄 RESUME_STUDIO — 把简历做成好玩的玩具
+
+> 把简历拆成结构化 JSON，表单与源码双向实时编辑。
+> 拖一拖、换个皮肤，A4 纸上直接出片。
+
+[`github.com/wksama/resume-studio`](https://github.com/wksama/resume-studio) · [`在线体验`](https://resume-studio.wencochen.workers.dev)
+
+<img src="assets/signal.svg" width="100%" alt="实时信号：把卫星变成壁纸、把影院带回家、把新闻钉在时间线上、把简历做成玩具、把无聊干掉、保持好奇。">
+
+## 🧬 极客信条 <sub>`// MANIFESTO`</sub>
+
+> 世界是一份没写完源码的程序，**好奇心**是唯一的调试器。
+
+- 不追热点，只造信号。
+- 能用一行解决的，绝不用两行；不能的，就把它变得很酷。
+- 对机器保持耐心，对无聊保持零容忍。
+- 总有一天，要找到 **ONE PIECE**。🏴‍☠️
+
+<br>
+
+<div align="center">
+
+`[ UPLINK ]` &nbsp; [GitHub](https://github.com/wksama) &nbsp;·&nbsp; [Blog](https://apksilo.com) &nbsp;·&nbsp; [Mail](mailto:1131691313@qq.com)
+
+</div>
+
+<details>
+<summary>☠️ <code>sudo open --classified</code> — 警告：此处封印着一个海贼梦，点开后果自负</summary>
+
+<br>
+
+```text
+              .=++:      :++=.       -*+==-       
+              ----:     .#*+=.      :##*==+.      
+                        *%#++:      -:.   :-      
+               .---.   -%##++:      .:--.         
+       .-     :++*+=   =%##++.    .=#%%%#+.       
+       :=.    =+##*+- --*%#*+. .--*%%##%##+       
+       :=+.  :+####**+##*%##+:-###%%%%%%###:      
+       :=++:-=*###*+=+*#%#####%%#%#*++*#%%#+:   -+
+  .     =+++++###==*##*+#%###%##%#==***++##*:.=#%#
+-++=. ::-+++++##+*%%%%%*+%#######=*%%%%%+*%%#%%%%+
+++++= :++++++*#*+%#####%+#%####%**%##%%%#+#%%%%%*-
++=+=+. ++++++*#**######%*######%*#%#%###%*#%%%%%#%
++=++=- =++++++###%##############*%%%%%%#%##%%%%%%#
+++=++=::+++++=*###############%%%%%%%%%######%%%%#
+=+===+=:=+++++#############%%#%%%%%%%%#########%%%
+:+===++==++=-#%%%%%%%%#######################%%%%#
+ :+=+==++++.:%%%%%%%@@@%%%%%%%%%%%%%%%%%%@%@=+%%%#
+  :==++++++. +*#%%%%%%%%%%%@@@@@@@@@@@@%%%%#.-%%#*
+   .-=++=++- *%%%#%%%%##%%%%%%%%%%%####%#*%= +%%*+
+      :--=++=*%@%%%%%%%%%%%%#%%%%%%%%%%%%%@--#%#*#
+         .+++++#%%@%%%%@%%%%%%%%%%%%%%@@%%#+%%%===
+-:.:.     .=++++***#%%%%%%%%%%@@%%%%%%%%###%%#=   
+*+:-+=. .   .-=+*##**##%%%%%%%%%%%%%#####%%#+:   .
+=#=.==.   .   .:-+#%%#################%#*+:.  ....
+:#*-:+-           -**#####%%%%%######*-.          
+:-#+:-=. .........-++++++****##****###:::.. ...:::
+```
+
+<div align="center">
+
+**「我是要成为海贼王的男人。」**
+
+</div>
+
+</details>
